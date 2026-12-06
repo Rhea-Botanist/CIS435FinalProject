@@ -2,7 +2,7 @@
     --primary-color: #ffffff;
     --secondary-color: #04356a;
     --text-color: black; 
-    --accent-color: #0077BE;
+    --accent-color: #ADD8E6;
     --spacing: 10px;
 }
 
@@ -13,16 +13,17 @@ html, body{
 }
 
 p{
-    color: var(--primary-color);
+    flex:1;
+    color: var(--text-color);
     font-weight: bold;
     margin-top: clamp(50px, 5px, 50px);
     margin-left: clamp(5px, 5px, 50px);
-    width: fit-content;
     max-width:100%;
     margin: 0;
     padding: 1px 1px;
     border: 4px solid var(--text-color);
     border-radius: 8px;
+    background-color: var(--primary-color);
     font-size: 30px;
 }
 
@@ -65,7 +66,7 @@ img {
     border-radius: 50%;
 }
 
- .nav-link{
+.nav-link{
     color: var(--text-color);
     position: relative;
     display: inline-block;
@@ -88,8 +89,6 @@ img {
     display: flex;
     align-items: center;
     gap: 20px;
-    flex-wrap: wrap;
-    margin-top: 20px;
 }
 
 .Profile-Column{
@@ -112,4 +111,35 @@ img {
     display: block;
 }
 
+.More-Info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.InforForMe{
+    flex: 1 1 0;
+    max-width: 100%;
+    margin: clamp( 5px, 50px);
+}
+
+.DearbornLogo{
+    max-width:300px; 
+    display: block;
+    border: 7px solid var(--text-color);
+    border-radius: 10px;
+    margin-top: clamp(20px, 5px, 50px);
+    margin-right: clamp(20px, 10px, 50px);
+}
+
+.Resume{
+    align-items: center;
+    gap: 20px;
+    border: 7px solid var(--text-color);
+    border-radius: 10px;
+    
+
+}
 
