@@ -1,9 +1,22 @@
 :root{
     --primary-color: #ffffff;
-    --secondary-color: #3a151c;
+    --secondary-color: #04356a;
     --text-color: black; 
     --accent-color: #0077BE;
     --spacing: 10px;
+}
+html, body{
+    margin: 0;
+    padding: 0;
+    background-color: var(--secondary-color);
+}
+
+p{
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-top: clamp(20px, 5px, 50px);
+    margin-left: clamp(5px, 5px, 50px);
+    border: 7px solid var(--text-color);
 }
 
 img {
@@ -18,16 +31,53 @@ img {
     width: 100%;
     height: 60px;
     display: flex;
-    align-items: right;
+    align-items: center;
+    justify-content: space-between;
     gap: var(--spacing);
     box-sizing: border-box; 
+    padding: 6px 24px;
+}
+.Logo{
+    display: flex;
+    align-items:center;
+    gap:10px; 
+    padding: 0 25px;
+    height: 50px;
+    font-size: 16px;
+    line-height: 50px;
+    border-radius: 25px;
+    background-color: var(--primary-color);
 }
 
+.Logo img{
+    float: left;
+    margin: 0 10px 0 -25px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
 
-
-.Name, .nav-link{
-    color: var(--primary-color);
+ .nav-link{
+    color: var(--text-color);
     position: relative;
     display: inline-block;
     white-space: nowrap;
+    border-radius: 1px;
+    border: 10px solid var(--primary-color);
+    background-color: var(--primary-color);
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
+
+.profile-image{
+    border: 7px solid var(--text-color);
+    margin-top: clamp(20px, 5px, 50px);
+    margin-left: clamp(5px, 5px, 50px);
+    border-radius: 10px;
+    flex: 0 1 280px;
+    max-width: 300px;
+    height: auto;
 }
