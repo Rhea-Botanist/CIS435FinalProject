@@ -26,8 +26,107 @@ img {
 }
 
 .Name, .nav-link{
-    color: var(--primary-color);
+    color: var(--text-color);
     position: relative;
     display: inline-block;
     white-space: nowrap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.ProjectRow{
+    display:flex;
+    align-items: stretch;
+    gap: 24px;
+    max-width: 1100px;
+}
+
+.InvolvementContainer{
+    flex: 0 1 1000px;
+    max-width: 700px;
+    min-width: 0;
+    position: relative;
+    margin-left: 24px;
+}
+
+.SlidesFades{
+    display:none;
+}
+
+.SlidesFades img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+
+}
+
+.SideText{
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+.PrevSlide, .NextSlide{
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    margin-top: -22px;
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+}
+
+.NextSlide{
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.PrevSlide:hover, .NextSlide:hover{
+    background-color: rgba(0,0,0,0.8);
+}
+
+.numbertext{
+    color: #f2f2f2;
+    font-size: 12px;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+}
+
+.DotsRow{
+    text-align: center;
+    margin-top: 8px;
+}
+
+.dot{
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover{
+    background-color: #717171;
+}
+
+.fade{
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade{
+    from{opacity: .4}
+    to {opacity: 1}
 }

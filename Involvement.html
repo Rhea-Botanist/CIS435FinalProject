@@ -3,8 +3,11 @@
 <head>   
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="AboutMe.css">  
     <title>Rheanna Bonot Portfolio</title>
+    <link rel="stylesheet" href="AboutMe.css">  
+    <link rel="stylesheet" href="Involvement.css">  
+    <script src="Involvement.js" defer></script>
+    
 </head>
 
 <body>
@@ -23,6 +26,38 @@
         </nav>
     </header>
 
-</body>
+<main>
+    <p> Project Phoenix</p>
+    <div class="ProjectRow">
+        <div class="InvolvementContainer">
+            <div class="SlidesFades"> 
+                <div class="numbertext fade">1/2 </div>
+                <img src="Images/InvolvementISC1.jpeg" alt="Purdue Comp" style="width:100%">
+                <p>
+                Competing at Purdue University, where our team won 3rd place for the competition.
+                </p>
+            </div>
 
+            <div class="SlidesFades fade"> 
+                <div class="numbertext">2/2 </div>
+                <img src="Images/InvolvementISC2.jpeg" alt="Purdue Comp" style="width:100%">
+                <p>
+                Representing the Intelligent Systems Club to convince the College of Engineering 
+                and Computer Science to award the Intelligent Systems Club for a $20,000 grant.
+                </p>
+            </div>
+
+            <a class="PrevSlide" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="NextSlide" onclick="plusSlides(1)">&#10095;</a>
+        
+            <div style="text-align:center">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+            </div>
+        </div>
+
+        <p class="SideText">Test test test test </p>
+    </div>
+</main>
+</body>
 </html>
